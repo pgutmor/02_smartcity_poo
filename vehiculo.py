@@ -74,9 +74,7 @@ class PatineteElectrico(Vehiculo):
                  capacidad_kwh: float, velocidad_maxima_kmh: float = 25.0):
         super().__init__(matricula, modelo, capacidad_kwh)
 
-<<<<<<< Updated upstream
         return self.nivel_bateria
-=======
         if velocidad_maxima_kmh > 25.0:
             raise ValueError("La velocidad máxima legal en ciudad es 25 km/h.")
 
@@ -97,4 +95,3 @@ class PatineteElectrico(Vehiculo):
     def obtener_estado(self) -> str:
         estado = super().obtener_estado()
         return f"{estado} | Vel. Máx: {self.velocidad_maxima_kmh} km/h"
->>>>>>> Stashed changes
